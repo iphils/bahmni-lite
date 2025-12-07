@@ -446,7 +446,7 @@ volumes:
   bahmni-document-images:
   bahmni-clinical-forms:
   crater-app-data:
-  bahmni-config:
+  # bahmni-config:  # Commented out to use local folder instead
   configuration_checksums:
   mart-data:
   metabase-data:
